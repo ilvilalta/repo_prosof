@@ -2,4 +2,4 @@
 
 MEMBRES GRUP:
 
-- Joan Vilalta, 1994909
+- Joan Vilalta Faig, 1994909
